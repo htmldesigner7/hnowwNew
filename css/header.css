@@ -28,6 +28,7 @@ header .navbar {
 .hamburger>span {
     display: flex;
     flex-direction: column;
+    justify-content: center;
     gap: 6px;
     width: 100%;
     height: 100%;
@@ -65,6 +66,9 @@ header .navbar {
 }
 
 .nav_links li a {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
     color: var(--white-color);
     font-size: 16px;
     font-weight: 600;
@@ -72,8 +76,65 @@ header .navbar {
     text-transform: uppercase;
 }
 
+/* original text */
+.nav_links li a span {
+    display: inline-block;
+    transition: transform 0.35s ease, color 0.35s ease;
+}
+
+/* duplicate text */
+.nav_links li a::after {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    top: 100%;
+    width: 100%;
+    color: var(--gold-color); /* 👈 hover color */
+    transition: transform 0.35s ease;
+}
+
+/* hover effect */
+.nav_links li a:hover span {
+    transform: translateY(-100%);
+    color: var(--gold-color);
+}
+
+.nav_links li a:hover::after {
+    transform: translateY(-100%);
+}
+
+
 .navbar_right {
     display: flex;
     align-items: center;
     gap: 14px;
+}
+
+
+.sticky-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    transition: all 0.35s ease-in-out;
+    background: transparent;
+    box-shadow: none;
+}
+
+/* Scroll hone ke baad apply hoga */
+.header-scrolled {
+    background: var(--secondary-color);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    filter:opacity(0.95);
+}
+
+/* Hide on scroll down */
+.header-hidden {
+    transform: translateY(-100%);
+}
+
+/* Show on scroll up */
+.header-visible {
+    transform: translateY(0);
 }

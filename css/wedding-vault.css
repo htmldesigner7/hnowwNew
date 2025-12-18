@@ -1,0 +1,61 @@
+.wedding_box {
+    padding: 40px 24px;
+    height: 100%;
+    background-color: #EDEAE4;
+    position: relative;
+    overflow: hidden;
+}
+
+.wedding_box::after {
+    content: "";
+    position: absolute;
+    right: -7px;
+    bottom: 0;
+    background: url(../images/ct_design.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 100px;
+    width: 100px;
+
+}
+
+.wedding_box_head {
+    color: #B58A46;
+    font-family: var(--heading-font);
+    font-size: 80px;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+
+.wedding_box_main {
+    position: relative;
+    padding: 0 35px;
+}
+
+.wedding_box_line {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    width: 100%;
+}
+
+.wedding_gifting {
+    background-color: var(--secondary-color);
+    padding: 44px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.wedding_gifting .wedding_svg1 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.wedding_gifting .wedding_svg2 {
+    position: absolute;
+    top: 0;
+    right: 0;
+}

@@ -3,3 +3,211 @@
         max-width: 1600px !important;
     }
 }
+
+@media (max-width:1710px) {
+    .container {
+        max-width: 1420px !important;
+    }
+
+    .hero_left_right {
+        top: 20%;
+    }
+
+    .section_header {
+        margin-bottom: 30px;
+    }
+
+    .magic_wrapper h2 {
+        font-size: 100px;
+    }
+
+    .magic_wrapper_h3 {
+        font-size: 34px;
+    }
+
+    .gesture_filter .dropdown {
+        padding-right: 55px;
+        font-size: 20px;
+    }
+
+    .gesture_title {
+        font-size: 24px;
+    }
+
+    .gesture_filter {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width:1601px) {
+
+    body {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .container {
+        max-width: 1330px !important;
+    }
+
+    .hero_left_right {
+        top: 18%;
+    }
+
+    .main_head {
+        font-size: 56px;
+    }
+
+    .mt_80 {
+        margin-top: 60px;
+    }
+
+    .section_header {
+        margin-bottom: 25px;
+    }
+
+    .com_btn {
+        padding: 11px 20px;
+        font-size: 16px;
+    }
+
+    .mt_120 {
+        margin-top: 90px;
+    }
+
+    .magic_wrapper h2 {
+        font-size: 90px;
+    }
+
+    .desire_slider.slick-initialized .slick-slide {
+        margin: 0 15px;
+    }
+
+    .sub_head {
+        font-size: 22px;
+    }
+
+    .title_60 {
+        font-size: 54px;
+    }
+
+    .mb_120 {
+        margin-bottom: 90px;
+    }
+
+}
+
+@media (max-width:1441px) {
+
+    .container {
+        max-width: 1190px !important;
+    }
+
+    .hero_left_right {
+        top: 20%;
+    }
+
+    .hero_left_right .sub_head {
+        font-size: 18px;
+    }
+
+    .nav_links li a {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .header_logo {
+        width: 120px;
+    }
+
+    .main_head {
+        font-size: 48px;
+    }
+
+    .gesture_box svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .title_60 {
+        font-size: 42px;
+    }
+
+    .com_btn {
+        padding: 11px 20px;
+        font-size: 14px;
+    }
+
+    .magic_wrapper h2 {
+        font-size: 80px;
+    }
+
+    .magic_wrapper_h3 {
+        font-size: 28px;
+        line-height: 38px;
+    }
+
+    .section_header .sub_head {
+        font-size: 18px;
+    }
+
+    .desire_box_bot_child svg {
+        height: 30px;
+        width: 30px;
+    }
+
+    .title_40 {
+        font-size: 28px;
+    }
+
+    .bespoke_box_bot {
+        padding: 34px 40px 0;
+    }
+
+    .mt_120 {
+        margin-top: 80px;
+    }
+
+}
+
+@media (max-width:1281px) {
+
+    .container {
+        max-width: 1070px !important;
+    }
+
+    .header_logo {
+        width: 100px;
+    }
+
+    .sub_head {
+        font-size: 20px;
+        line-height: 24px;
+    }
+
+    .mt_120 {
+        margin-top: 60px;
+    }
+
+    .magic_wrapper h2 {
+        font-size: 70px;
+    }
+
+    .magic_wrapper_h3 {
+        font-size: 24px;
+        line-height: 28px;
+    }
+
+    .section_header .sub_head {
+        font-size: 16px;
+    }
+
+    .title_60 {
+        font-size: 36px;
+    }
+
+    .mb_120 {
+        margin-bottom: 60px;
+    }
+}
